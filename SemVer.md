@@ -28,7 +28,7 @@ make test # vet, cover, etc
 ## Publish
 
 ```
-# git push origin -tags
+# git push origin --tags
 # publish artifact, e.g. docker push
 ```
 
